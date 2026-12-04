@@ -421,7 +421,7 @@
 				<equipment slot="Item0" id="Item.sturgia_axe_4_t4" />
 				<equipment slot="Item2" id="Item.northern_round_shield" />
 				<equipment slot="Item3" id="Item.northern_throwing_axe_1_t1" />
-				<equipment slot="Head" id="Item.northern_warlord_helmet" />
+				<equipment slot="Head" id="Item.northern_goggled_helmet" />
 				<equipment slot="Cape" id="Item.bearskin" />
 				<equipment slot="Body" id="Item.decorated_nordic_hauberk" />
 				<equipment slot="Leg" id="Item.mail_chausses" />
